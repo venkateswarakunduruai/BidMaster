@@ -90,6 +90,20 @@ Bidding/
 
 ---
 
+## Full-Stack Docker Deployment (Frontend + Backend + PostgreSQL)
+
+Run the entire application (PostgreSQL + Spring Boot + Nginx React Frontend) with one command:
+
+```bash
+docker compose up -d --build
+```
+
+- **Frontend:** http://localhost:3000 (Nginx proxies `/api/*` and `/ws` WebSockets to `backend:8080`)
+- **Backend API:** http://localhost:8080
+- **Health Check:** http://localhost:8080/actuator/health
+
+---
+
 ## Local Installation & Running
 
 1. **PostgreSQL Setup**:
